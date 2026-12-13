@@ -1,0 +1,6 @@
+{
+  "name": "Mi Portal",
+  "description": "Portal de acceso privado con registro, inicio de sesión y registro de accesos en Neon PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
